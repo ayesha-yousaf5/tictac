@@ -7,10 +7,12 @@
     <style>
         body {
             font-family: Arial, sans-serif;
+            margin: 0;
             display: flex;
+            flex-direction: column;
             justify-content: center;
             align-items: center;
-            height: 100vh;
+            min-height: 100vh;
             background-color: #f4f4f4;
         }
         #gameBoard {
@@ -20,6 +22,7 @@
             gap: 5px;
         }
         .cell {
+            box-sizing: border-box;
             width: 100px;
             height: 100px;
             display: flex;
@@ -31,7 +34,8 @@
             cursor: pointer;
         }
         #message {
-            margin-top: 20px;
+            margin: 20px 0;
+            min-height: 1.2em;
             font-size: 1.5rem;
         }
     </style>
